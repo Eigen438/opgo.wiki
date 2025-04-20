@@ -1,8 +1,8 @@
 Welcome to the opgo wiki!
 
-Support key algorithm
+Support signing method algorithm
 
-| Algorithm　|  |  |  |
+| algorithm　|  |  |  |
 | --- | --- | --- | --- |
 | rsa | RS256 | RS384 | RS512 |
 | rsa | PS256 | PS384 | PS512 |
